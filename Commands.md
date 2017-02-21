@@ -13,7 +13,7 @@
 | :------ | :---------- |
 | /home | デフォルトホームへ移動する |
 | /home -n *< home_name >* | 名前付きホームへ移動する |
-| /home -p *< player_name >* | 他のプレイヤーのデフォルトホームへ移動する |
-| /home -p *< player_name >* -n *< home_name >* | 他のプレイヤーの名前付きホームへ移動する |
+| /home -p *< player_name >* | 指定したプレイヤーのデフォルトホームへ移動する |
+| /home -p *< player_name >* -n *< home_name >* | 指定したプレイヤーの名前付きホームへ移動する |
 | /home set | 自分のいる場所をデフォルトホームに設定する |
 | /home set *< home_name >* | 自分のいる場所を名前付きホームに設定する |
