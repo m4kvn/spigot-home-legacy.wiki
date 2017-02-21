@@ -10,7 +10,11 @@
 | Permission | Description | Default |
 | :--------- | :---------- | :-----: |
 | homes.command | Allow use of home command | true |
+| homes.command.name | Allow use of named home command | true |
+| homes.command.player | Allow use of player's home command | true |
+| homes.command.player.name | Allow use of Player's named home command | true |
 | homes.command.set | Allow use of home set command | true |
+| homes.command.set.name | Allow use of named home set command | true |
 
 ***
 
