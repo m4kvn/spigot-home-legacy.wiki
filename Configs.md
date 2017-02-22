@@ -11,7 +11,7 @@
 # Configs
 
 | 設定 | 説明 |
-| :----- | :-----: |
+| :----- | :------ |
 | Allow showing debug messages | デバッグメッセージを許可する |
 | Allow using named home | 名前付きホーム機能の使用を許可する |
 | Allow using player's home | プレイヤーホーム機能の使用を許可する |
