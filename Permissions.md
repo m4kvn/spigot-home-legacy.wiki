@@ -1,6 +1,4 @@
-List of permissions to use Homes' function.  
-All users are granted privileges from the beginning for users given ops permission by the server.  
-Granting `homes.general` permission gives you all the general authority.  
+List of permissions to use Homes' function. All users are granted privileges from the beginning for users given ops permission by the server. Granting `homes.general` permission gives you all the general authority.  
 
 ### Permission Set
 
@@ -22,9 +20,7 @@ Granting `homes.general` permission gives you all the general authority.
 
 ***
 
-Homes の機能を利用するための権限の一覧です。  
-サーバーにより ops 権限が与えられているユーザーには、最初から全ての権限が与えられています。  
-`homes.general` 権限を与えると、一般権限を全て与えることができます。
+Homes の機能を利用するための権限の一覧です。 サーバーにより ops 権限が与えられているユーザーには、最初から全ての権限が与えられています。  `homes.general` 権限を与えると、一般権限を全て与えることができます。
 
 ### 権限セット
 
