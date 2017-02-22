@@ -7,7 +7,16 @@
 | /home set | Set your location to your default home |
 | /home set *[home_name]* | Set your location to your named home |
 
+## Example
+
+- /home -n myhome
+- /home -p Nepian
+- /home -p Nepian -n myhome
+- /home set myhome
+
 ***
+
+# Commands
 
 | コマンド | 説明 |
 | :------ | :---------- |
@@ -17,3 +26,10 @@
 | /home -p *[player_name]* -n *[home_name]* | 指定したプレイヤーの名前付きホームへ移動する |
 | /home set | 自分のいる場所をデフォルトホームに設定する |
 | /home set *[home_name]* | 自分のいる場所を名前付きホームに設定する |
+
+## 使用例
+
+- /home -n myhome
+- /home -p Nepian
+- /home -p Nepian -n myhome
+- /home set myhome
