@@ -1,19 +1,30 @@
 | Command | Description |
 | :------ | :---------- |
+| home | Teleport to your home |
+| set | Set your location to your home |
+| list | Display the list of your homes |
+| delete | Delete your home |
+| help | Display the list of commands or the command usage |
+
+## home command
+
+| Command | Description |
+| :------ | :---------- |
 | `/home` | Teleport to your set default home |
 | `/home -n <home_name>` | Teleport to your set named home |
 | `/home -p <player_name>` | Teleport to player's set default home |
 | `/home -p <player_name> -n <home_name>` | Teleport to player's set named home |
+
+## set command
+
+| Command | Description |
+| :------ | :---------- |
 | `/home set` | Set your location to your default home |
 | `/home set <home_name>` | Set your location to your named home |
+
+## list command
+
+| Command | Description |
+| :------ | :---------- |
 | `/home list` | Display the list of your homes |
 | `/home list <player_name>` | Display the list of player's homes |
-
-## Example
-
-- /home -n myhome
-- /home -p Nepian
-- /home -p Nepian -n myhome
-- /home set myhome
-- /home list
-- /home list Nepian
