@@ -35,10 +35,12 @@
 
 | Command | Description |
 | :------ | :---------- |
-|  |  |
+| `/home delete` |  |
+| `/home delete <home_name>` |  |
 
 ### help command
 
 | Command | Description |
 | :------ | :---------- |
-|  |  |
+| `/home help` |  |
+| `/home help <command_name> |  |
