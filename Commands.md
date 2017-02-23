@@ -35,12 +35,12 @@
 
 | Command | Description |
 | :------ | :---------- |
-| `/home delete` |  |
-| `/home delete <home_name>` |  |
+| `/home delete` | Delete your default home |
+| `/home delete <home_name>` | Delete your named home |
 
 ### help command
 
 | Command | Description |
 | :------ | :---------- |
-| `/home help` |  |
-| `/home help <command_name>` |  |
+| `/home help` | Display the list of Homes commands |
+| `/home help <command_name>` | Display the usage of Homes command |
