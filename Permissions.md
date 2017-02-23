@@ -17,6 +17,8 @@ List of permissions to use Homes' function. All users are granted privileges fro
 | homes.command.player.name | Allow use of Player's named home command | true |
 | homes.command.set | Allow use of home set command | true |
 | homes.command.set.name | Allow use of named home set command | true |
+| homes.command.list | Allow use of home list command | true |
+| homes.command.list.player | Allow use of player's home list command | true |
 
 ***
 
@@ -41,3 +43,5 @@ Homes の機能を利用するための権限の一覧です。 サーバーに�
 | homes.command.player.name | home -p [player_name] -n [home_name] コマンドの使用を許可 | true |
 | homes.command.set | home set コマンドの使用を許可 | true |
 | homes.command.set.name | home set [home_name] コマンドの使用を許可| true |
+| homes.command.list | home list コマンドの使用を許可 | true |
+| homes.command.list.player | home list [player_name] コマンドの使用を許可 | true |
