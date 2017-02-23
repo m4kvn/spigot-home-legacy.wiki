@@ -1,10 +1,10 @@
 | Command | Description |
 | :------ | :---------- |
-| [home](#home command) | Teleport to your home |
-| set | Set your location to your home |
-| list | Display the list of your homes |
-| delete | Delete your home |
-| help | Display the list of commands or the command usage |
+| [home](#home-command) | Teleport to your home |
+| [set](#set-command) | Set your location to your home |
+| [list](#list-command) | Display the list of your homes |
+| [delete](#delete-command) | Delete your home |
+| [help](#help-command) | Display the list of commands or the command usage |
 
 ## home command
 
