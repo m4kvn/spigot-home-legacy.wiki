@@ -6,7 +6,9 @@
 | [delete](#delete-command) | Delete your home |
 | [help](#help-command) | Display the list of commands or the command usage |
 
-## home command
+## Command Usages
+
+### home command
 
 | Command | Description |
 | :------ | :---------- |
@@ -15,16 +17,28 @@
 | `/home -p <player_name>` | Teleport to player's set default home |
 | `/home -p <player_name> -n <home_name>` | Teleport to player's set named home |
 
-## set command
+### set command
 
 | Command | Description |
 | :------ | :---------- |
 | `/home set` | Set your location to your default home |
 | `/home set <home_name>` | Set your location to your named home |
 
-## list command
+### list command
 
 | Command | Description |
 | :------ | :---------- |
 | `/home list` | Display the list of your homes |
 | `/home list <player_name>` | Display the list of player's homes |
+
+### delete command
+
+| Command | Description |
+| :------ | :---------- |
+|  |  |
+
+### help command
+
+| Command | Description |
+| :------ | :---------- |
+|  |  |
