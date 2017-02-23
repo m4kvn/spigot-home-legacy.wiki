@@ -17,6 +17,16 @@
 | `/home -p <player_name>` | Teleport to player's set default home |
 | `/home -p <player_name> -n <home_name>` | Teleport to player's set named home |
 
+![](https://media.giphy.com/media/3o84TXdbHomPjoK3Ly/giphy.gif)
+
+#### Example
+
+- /home : Teleport to your default home
+- /home -n myhome : Teleport to your home named myhome
+- /home -p Nepian : Teleport to Nepian's default home
+- /home -p Nepian -n myhome : Teleport to Nepian's home named myhome
+- /home -n myhome -p Nepian
+
 ### set command
 
 | Command | Description |
