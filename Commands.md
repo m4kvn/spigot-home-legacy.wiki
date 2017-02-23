@@ -1,6 +1,6 @@
 | Command | Description |
 | :------ | :---------- |
-| home | Teleport to your home |
+| [home](#home command) | Teleport to your home |
 | set | Set your location to your home |
 | list | Display the list of your homes |
 | delete | Delete your home |
