@@ -43,4 +43,4 @@
 | Command | Description |
 | :------ | :---------- |
 | `/home help` |  |
-| `/home help <command_name> |  |
+| `/home help <command_name>` |  |
