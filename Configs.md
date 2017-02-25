@@ -5,6 +5,7 @@
 | Allow using player's home | true |
 | Allow respawning default home | true |
 | Allow checking update | true |
+| Allow setting home private | true |
 
 ***
 
