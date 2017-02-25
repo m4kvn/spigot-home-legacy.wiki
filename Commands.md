@@ -1,10 +1,11 @@
 | Command | Description |
 | :------ | :---------- |
 | [home](#home-command) | Teleport to your home |
-| [set](#set-command) | Set your location to your home |
-| [list](#list-command) | Display the list of your homes |
-| [delete](#delete-command) | Delete your home |
-| [help](#help-command) | Display the list of commands or the command usage |
+| [home set](#set-command) | Set your location to your home |
+| [home list](#list-command) | Display the list of your homes |
+| [home delete](#delete-command) | Delete your home |
+| [home help](#help-command) | Display the list of commands or the command usage |
+| [home private](#private-command) | Set your home private or public |
 
 # Command Usages
 
@@ -54,3 +55,12 @@
 | :------ | :---------- |
 | `/home help` | Display the list of Homes commands |
 | `/home help <command_name>` | Display the usage of Homes command |
+
+## private command
+
+When you set your home with [set command](#set-command), your home is public. So other players can teleport to your home. However, by using this command, you can make your home private. Then, other players can not check your home with [list command](#list-command) and can not teleport.
+
+| Command | Description |
+| :------ | :---------- |
+| `/home private (on/off)` | Set your default home private or public |
+| `/home private (on/off) <home_name>` | Set your named home private or public |
