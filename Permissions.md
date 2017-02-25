@@ -23,3 +23,4 @@ List of permissions to use Homes' function. All users are granted privileges fro
 | homes.command.delete.name | Allow `/home delete <home_name>` |
 | homes.command.help | Allow `/home help` |
 | homes.command.help.command | Allow `/home help <command_name>` |
+| homes.command.private | Allow `/home private (on/off) <home_name>` |
