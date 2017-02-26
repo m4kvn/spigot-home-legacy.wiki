@@ -6,4 +6,5 @@
 | Allow respawning default home | true |
 | Allow checking update | true |
 | Allow setting home private | true |
+| Allow invitation | true |
 | The limit number of named home | -1 |
