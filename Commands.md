@@ -6,6 +6,7 @@
 | [home delete](#delete-command) | Delete your home |
 | [home help](#help-command) | Display the list of commands or the command usage |
 | [home private](#private-command) | Set your home private or public |
+| [home invite](#invite-command) | Invite the other player to your home |
 
 # Command Usages
 
@@ -14,17 +15,16 @@
 | Command | Description |
 | :------ | :---------- |
 | `/home` | Teleport to your set default home |
-| `/home -n <home_name>` | Teleport to your set named home |
+| `/home <home_name>` | Teleport to your set named home |
 | `/home -p <player_name>` | Teleport to player's set default home |
-| `/home -p <player_name> -n <home_name>` | Teleport to player's set named home |
+| `/home -p <player_name> <home_name>` | Teleport to player's set named home |
 
 ### Example
 
 - /home : Teleport to your default home
-- /home -n myhome : Teleport to your home named myhome
+- /home myhome : Teleport to your home named myhome
 - /home -p Nepian : Teleport to Nepian's default home
-- /home -p Nepian -n myhome : Teleport to Nepian's home named myhome
-- /home -n myhome -p Nepian
+- /home -p Nepian myhome : Teleport to Nepian's home named myhome
 
 ![](https://github.com/MasahiroSaito/Homes/blob/master/assets/home.gif)
 
@@ -64,3 +64,11 @@ When you set your home with [set command](#set-command), your home is public. So
 | :------ | :---------- |
 | `/home private (on/off)` | Set your default home private or public |
 | `/home private (on/off) <home_name>` | Set your named home private or public |
+
+## invite command
+
+| Command | Description |
+| :------ | :---------- |
+| `/home invite` | Accept an invitation |
+| `/home invite <player_name>` | Invite to your default home |
+| `/home invite <player_name> <home_name>` | Invite to your named home |
