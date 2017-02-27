@@ -26,7 +26,7 @@
 - `/home -p Nepian` : Teleport to Nepian's default home
 - `/home myhome -p Nepian` : Teleport to Nepian's home named _myhome_
 
-    ![](https://github.com/MasahiroSaito/Homes/blob/master/assets/home.gif)
+![](https://github.com/MasahiroSaito/Homes/blob/master/assets/home.gif)
 
 ## set command
 
