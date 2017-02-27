@@ -21,10 +21,10 @@
 
 ### Example
 
-- /home : Teleport to your default home
-- /home myhome : Teleport to your home named myhome
-- /home -p Nepian : Teleport to Nepian's default home
-- /home myhome -p Nepian : Teleport to Nepian's home named myhome
+- `/home` : Teleport to your default home
+- `/home myhome` : Teleport to your home named _myhome_
+- `/home -p Nepian` : Teleport to Nepian's default home
+- `/home myhome -p Nepian` : Teleport to Nepian's home named _myhome_
 
 ![](https://github.com/MasahiroSaito/Homes/blob/master/assets/home.gif)
 
@@ -37,8 +37,8 @@
 
 ### Example
 
-- /home set
-- /home set myhome
+- `/home set` : Set your location to your default home
+- `/home set myhome` : Set your location to your home named _myhome_
 
 ## list command
 
@@ -49,8 +49,8 @@
 
 ### Example
 
-- /home list
-- /home list Nepian
+- `/home list` : Display the list of your homes
+- `/home list Nepian` : Display the list of _Nepian_'s homes
 
 ## delete command
 
@@ -61,8 +61,8 @@
 
 ### Example
 
-- /home delete
-- /home delete myhome
+- `/home delete` : Delete your default home
+- `/home delete myhome` : Delete your home named _myhome_
 
 ## help command
 
@@ -73,9 +73,9 @@
 
 ### Example
 
-- /home help
-- /home help invite
-- /home help private
+- `/home help` : Display the list of Homes commands
+- `/home help invite` : Display the usage of _invite_ command
+- `/home help private` : Display the usage of _private_ command
 
 ## private command
 
@@ -88,10 +88,10 @@ When you set your home with [set command](#set-command), your home is public. So
 
 ### Example
 
-- /home private on
-- /home private off
-- /home private on myhome
-- /home private off myhome
+- `/home private on` : Set your default home **private**
+- `/home private off` : Set your default home **public**
+- `/home private on myhome` : Set your home named _myhome_ **private**
+- `/home private off myhome` : Set your home named _myhome_ **public**
 
 ## invite command
 
@@ -99,12 +99,12 @@ You can invite other players to your home. The invited player can use the comman
 
 | Command | Description |
 | :------ | :---------- |
-| `/home invite` | Accept an invitation |
+| `/home invite` | Accept the invitation |
 | `/home invite <player_name>` | Invite to your default home |
 | `/home invite <player_name> <home_name>` | Invite to your named home |
 
 ### Example
 
-- /home invite
-- /home invite Nepian
-- /home invite Nepian myhome
+- `/home invite` : Accept the invitation you received
+- `/home invite Nepian` : Invite _Nepian_ to your default home
+- `/home invite Nepian myhome` : Invite _Nepian_ to your home named _myhome_
