@@ -17,7 +17,7 @@
 | `/home` | Teleport to your set default home |
 | `/home <home_name>` | Teleport to your set named home |
 | `/home -p <player_name>` | Teleport to player's set default home |
-| `/home -p <player_name> <home_name>` | Teleport to player's set named home |
+| `/home <home_name> -p <player_name>` | Teleport to player's set named home |
 
 ### Example
 
@@ -66,6 +66,8 @@ When you set your home with [set command](#set-command), your home is public. So
 | `/home private (on/off) <home_name>` | Set your named home private or public |
 
 ## invite command
+
+You can invite other players to your home. The invited player can use the command to accept the invitation.　Also, the invitation will be automatically rejected after 30 seconds.
 
 | Command | Description |
 | :------ | :---------- |
