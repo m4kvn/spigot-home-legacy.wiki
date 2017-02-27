@@ -24,7 +24,7 @@
 - /home : Teleport to your default home
 - /home myhome : Teleport to your home named myhome
 - /home -p Nepian : Teleport to Nepian's default home
-- /home -p Nepian myhome : Teleport to Nepian's home named myhome
+- /home myhome -p Nepian : Teleport to Nepian's home named myhome
 
 ![](https://github.com/MasahiroSaito/Homes/blob/master/assets/home.gif)
 
@@ -35,12 +35,22 @@
 | `/home set` | Set your location to your default home |
 | `/home set <home_name>` | Set your location to your named home |
 
+### Example
+
+- /home set
+- /home set myhome
+
 ## list command
 
 | Command | Description |
 | :------ | :---------- |
 | `/home list` | Display the list of your homes |
 | `/home list <player_name>` | Display the list of player's homes |
+
+### Example
+
+- /home list
+- /home list Nepian
 
 ## delete command
 
@@ -49,12 +59,23 @@
 | `/home delete` | Delete your default home |
 | `/home delete <home_name>` | Delete your named home |
 
+### Example
+
+- /home delete
+- /home delete myhome
+
 ## help command
 
 | Command | Description |
 | :------ | :---------- |
 | `/home help` | Display the list of Homes commands |
 | `/home help <command_name>` | Display the usage of Homes command |
+
+### Example
+
+- /home help
+- /home help invite
+- /home help private
 
 ## private command
 
@@ -65,6 +86,13 @@ When you set your home with [set command](#set-command), your home is public. So
 | `/home private (on/off)` | Set your default home private or public |
 | `/home private (on/off) <home_name>` | Set your named home private or public |
 
+### Example
+
+- /home private on
+- /home private off
+- /home private on myhome
+- /home private off myhome
+
 ## invite command
 
 You can invite other players to your home. The invited player can use the command to accept the invitation. Also, the invitation will be automatically rejected after 30 seconds.
@@ -74,3 +102,9 @@ You can invite other players to your home. The invited player can use the comman
 | `/home invite` | Accept an invitation |
 | `/home invite <player_name>` | Invite to your default home |
 | `/home invite <player_name> <home_name>` | Invite to your named home |
+
+### Example
+
+- /home invite
+- /home invite Nepian
+- /home invite Nepian myhome
