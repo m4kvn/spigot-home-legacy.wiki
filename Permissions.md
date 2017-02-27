@@ -14,7 +14,7 @@ List of permissions to use Homes' function. All users are granted privileges fro
 | homes.command | Allow `/home` |
 | homes.command.name | Allow `/home <home_name>` |
 | homes.command.player | Allow `/home -p <player_name>` |
-| homes.command.player.name | Allow `/home -p <player_name> <home_name>` |
+| homes.command.player.name | Allow `/home <home_name> -p <player_name>` |
 | homes.command.set | Allow `/home set` |
 | homes.command.set.name | Allow `/home set <home_name>` |
 | homes.command.list | Allow `/home list` |
