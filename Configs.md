@@ -2,7 +2,7 @@
 | :----- | :-----: |
 | Allow showing debug messages | false |
 | Allow using named home | true |
-| Allow using player's home | true |
+| Allow using player home | true |
 | Allow respawning default home | true |
 | Allow checking update | true |
 | Allow setting home private | true |
