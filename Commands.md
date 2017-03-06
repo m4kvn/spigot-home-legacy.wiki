@@ -93,6 +93,14 @@ When you set your home with [set command](#set-command), your home is public. So
 - `/home private on myhome` : Set your home named _myhome_ **private**
 - `/home private off myhome` : Set your home named _myhome_ **public**
 
+### Specification
+
+- The configuration `Allow setting home private`
+- The permission `homes.command.private`
+- The permission `homes.command.private.name`
+- The home that does not exist can not be privatized
+- The home set for private is not listed from others
+
 ## invite command
 
 You can invite other players to your home. The invited player can use the command to accept the invitation. Also, the invitation will be automatically rejected after 30 seconds.
