@@ -95,11 +95,13 @@ When you set your home with [set command](#set-command), your home is public. So
 
 ### Specification
 
+- Other players can not teleport home set to private
+- Other players can not list homes set to private
+- You can invite other players to the private home by invite command
+- You can not set your home private if it is not exist
 - The configuration `Allow setting home private`
 - The permission `homes.command.private`
 - The permission `homes.command.private.name`
-- The home that does not exist can not be privatized
-- The home set for private is not listed from others
 
 ## invite command
 
