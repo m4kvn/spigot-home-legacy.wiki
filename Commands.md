@@ -28,6 +28,8 @@
 
 ![](https://github.com/MasahiroSaito/Homes/blob/master/assets/home.gif)
 
+***
+
 ## set command
 
 | Command | Description |
@@ -39,6 +41,8 @@
 
 - `/home set` : Set your location to your default home
 - `/home set myhome` : Set your location to your home named _myhome_
+
+***
 
 ## list command
 
@@ -52,6 +56,8 @@
 - `/home list` : Display the list of your homes
 - `/home list Nepian` : Display the list of _Nepian_'s homes
 
+***
+
 ## delete command
 
 | Command | Description |
@@ -63,6 +69,8 @@
 
 - `/home delete` : Delete your default home
 - `/home delete myhome` : Delete your home named _myhome_
+
+***
 
 ## help command
 
@@ -76,6 +84,8 @@
 - `/home help` : Display the list of Homes commands
 - `/home help invite` : Display the usage of _invite_ command
 - `/home help private` : Display the usage of _private_ command
+
+***
 
 ## private command
 
@@ -113,6 +123,8 @@ When you set your home with [set command](#set-command), your home is public. So
 | `Allow setting home private` |
 | `Allow using named home` |
 
+***
+
 ## invite command
 
 You can invite other players to your home. The invited player can use the command to accept the invitation. Also, the invitation will be automatically rejected after 30 seconds.
@@ -128,3 +140,25 @@ You can invite other players to your home. The invited player can use the comman
 - `/home invite` : Accept the invitation you received
 - `/home invite Nepian` : Invite _Nepian_ to your default home
 - `/home invite Nepian myhome` : Invite _Nepian_ to your home named _myhome_
+
+### Specification
+
+- You can invite other players to your home
+- You can accept the invitation
+- The invitation will be automatically rejected after 30 seconds
+- You receive the message when other player accept your invitation
+- You receive the message when you receive the invitation from other players
+
+| Command | Permissions |
+| :------ | :---------- |
+| `/home invite` | `homes.command` |
+| `/home invite <player_name>` | `homes.command` |
+|  | `homes.command.invite` |
+| `/home invite <player_name> <home_name>` | `homes.command` |
+|  | `homes.command.invite` |
+|  | `homes.command.invite.name` |
+
+| Configurations |
+| :------------- |
+| `Allow invitation` |
+| `Allow using named home` |
