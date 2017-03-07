@@ -110,6 +110,8 @@ When you set your home with [set command](#set-command), your home is public. So
 - You can invite other players to the private home by invite command
 - You can not set your home private if it is not exist
 
+### Permissions
+
 | Command | Permissions |
 | :------ | :---------- |
 | `/home private (on/off)` | `homes.command` |
@@ -117,6 +119,8 @@ When you set your home with [set command](#set-command), your home is public. So
 | `/home private (on/off) <home_name>` | `homes.command` |
 |  | `homes.command.private` |
 |  | `homes.command.private.name` |
+
+### Configurations
 
 | Configurations |
 | :------------- |
@@ -149,6 +153,8 @@ You can invite other players to your home. The invited player can use the comman
 - You receive the message when other player accept your invitation
 - You receive the message when you receive the invitation from other players
 
+### Permissions
+
 | Command | Permissions |
 | :------ | :---------- |
 | `/home invite` | `homes.command` |
@@ -157,6 +163,8 @@ You can invite other players to your home. The invited player can use the comman
 | `/home invite <player_name> <home_name>` | `homes.command` |
 |  | `homes.command.invite` |
 |  | `homes.command.invite.name` |
+
+### Configurations
 
 | Configurations |
 | :------------- |
