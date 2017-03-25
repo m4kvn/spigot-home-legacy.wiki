@@ -161,7 +161,6 @@ You can invite other players to your home. The invited player can use the comman
 | `/home invite <player_name>` | `homes.command` |
 |  | `homes.command.invite` |
 | `/home invite <player_name> <home_name>` | `homes.command` |
-|  | `homes.command.invite` |
 |  | `homes.command.invite.name` |
 
 ### Configurations
@@ -169,4 +168,3 @@ You can invite other players to your home. The invited player can use the comman
 | Configurations |
 | :------------- |
 | `Allow invitation` |
-| `Allow using named home` |
