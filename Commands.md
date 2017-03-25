@@ -87,7 +87,7 @@
 
 ***
 
-## private command
+## Private command
 
 When you set your home with [set command](#set-command), your home is public. So other players can teleport to your home. However, by using this command, you can make your home private. Then, other players can not check your home with [list command](#list-command) and can not teleport.
 
