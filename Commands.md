@@ -6,7 +6,7 @@
 | [home delete](#delete-command) | Delete your home |
 | [home help](#help-command) | Display the list of commands or the command usage |
 | [home private](#private-command) | Set your home private or public |
-| [home invite](#invite-command) | Invite the other player to your home |
+| [home invite](#Invite-command) | Invite the other player to your home |
 
 # Command Usages
 
@@ -129,7 +129,7 @@ When you set your home with [set command](#set-command), your home is public. So
 
 ***
 
-## invite command
+## Invite command
 
 You can invite other players to your home. The invited player can use the command to accept the invitation. Also, the invitation will be automatically rejected after 30 seconds.
 
