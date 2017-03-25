@@ -153,18 +153,16 @@ You can invite other players to your home. The invited player can use the comman
 - You receive the message when other player accept your invitation
 - You receive the message when you receive the invitation from other players
 
-### Permissions
+### Invite Player Command
 
-| Command | Permissions |
-| :------ | :---------- |
-| `/home invite` | `homes.command` |
-| `/home invite <player_name>` | `homes.command` |
-|  | `homes.command.invite` |
-| `/home invite <player_name> <home_name>` | `homes.command` |
-|  | `homes.command.invite.name` |
+| Keys | Values |
+| :--- | :----- |
+| Permissions | `homes.command` `homes.command.invite` |
+| Configs | `Allow invitation` |
 
-### Configurations
+### Invite Player Name Command
 
-| Configurations |
-| :------------- |
-| `Allow invitation` |
+| Keys | Values |
+| :--- | :----- |
+| Permissions | `homes.command` `homes.command.invite.name` |
+| Configs | `Allow invitation` `Allow using named home` `Allow using player home` |
