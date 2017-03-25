@@ -6,7 +6,7 @@
 | [home delete](#delete-command) | Delete your home |
 | [home help](#help-command) | Display the list of commands or the command usage |
 | [home private](#private-command) | Set your home private or public |
-| [home invite](#Invite-command) | Invite the other player to your home |
+| [home invite](#invite-command) | Invite the other player to your home |
 
 # Command Usages
 
