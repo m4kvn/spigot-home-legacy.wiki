@@ -133,6 +133,8 @@ When you set your home with [set command](#set-command), your home is public. So
 
 You can invite other players to your home. The invited player can use the command to accept the invitation. Also, the invitation will be automatically rejected after 30 seconds.
 
+### Usage
+
 | Command | Description |
 | :------ | :---------- |
 | `/home invite` | Accept the invitation |
@@ -152,17 +154,3 @@ You can invite other players to your home. The invited player can use the comman
 - The invitation will be automatically rejected after 30 seconds
 - You receive the message when other player accept your invitation
 - You receive the message when you receive the invitation from other players
-
-### Invite Player Command
-
-| Keys | Values |
-| :--- | :----- |
-| Permissions | `homes.command` `homes.command.invite` |
-| Configs | `Allow invitation` |
-
-### Invite Player Name Command
-
-| Keys | Values |
-| :--- | :----- |
-| Permissions | `homes.command` `homes.command.invite.name` |
-| Configs | `Allow invitation` `Allow using named home` `Allow using player home` |
