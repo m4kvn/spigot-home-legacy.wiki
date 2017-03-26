@@ -11,7 +11,6 @@ List of permissions to use Homes' function. All users are granted privileges fro
 
 | Permission | Description |
 | :--------- | :---------- |
-| homes.update | Allow update messages when the player joined |
 | homes.command | Allow `/home` |
 | homes.command.name | Allow `/home <home_name>` |
 | homes.command.player | Allow `/home -p <player_name>` |
@@ -28,3 +27,9 @@ List of permissions to use Homes' function. All users are granted privileges fro
 | homes.command.private.name | Allow `/home private (on/off) <home_name>` |
 | homes.command.invite | Allow `/home invite <player_name>` |
 | homes.command.invite.name | Allow `/home invite <player_name> <home_name>` |
+
+### Other Permission
+
+| Permission | Description |
+| :--------- | :---------- |
+| homes.update | Allow update messages when the player joined |
