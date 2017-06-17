@@ -34,3 +34,4 @@ List of permissions to use Homes' function. All users are granted privileges fro
 | :--------- | :---------- |
 | homes.admin | Allow all permissions and displayed private homes |
 | homes.update | Allow update messages when the player joined |
+| homes.command.reload | Allow `/home reload` |
