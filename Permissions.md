@@ -32,4 +32,5 @@ List of permissions to use Homes' function. All users are granted privileges fro
 
 | Permission | Description |
 | :--------- | :---------- |
+| homes.admin | Allow all permissions and displayed private homes |
 | homes.update | Allow update messages when the player joined |
